@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>24.7李海燕20241943056</title>
+    <link rel="stylesheet" href="https://at.alicdn.com/t/c/font_5053725_wgpktbf1q8c.css">
+    <style>
+        *{
+            list-style: none;
+            text-decoration: none;
+            font-size: 20px ;
+            margin: 0; 
+            padding: 0; 
+            color: white;
+        }
+        body{
+            background:linear-gradient(to right,rgb(244, 212, 212),rgb(180, 243, 185));
+        }
+        .he{
+            width: 500px;
+            height: 500px;
+            margin: auto;
+            align-items: center;
+            justify-content: center;
+            display: flex;
+            flex-direction: column;
+        }
+        @keyframes daxiao {
+            0%{
+                transform: scale(1);
+            }
+            50%{
+                transform: scale(1.1);
+            }
+            100%{
+                transform: scale(1);
+            }
+        }
+        .biao>li:hover{
+            animation-play-state: paused;
+            background-color: #9a9a9a;
+        }
+        .biao>li:not(:hover){
+            animation-play-state: running;
+        }
+        .biao>li{
+            position: relative; 
+            background-color: rgb(127, 183, 226);
+            width: 90px;
+            height: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 25px 0;
+            border-radius: 5px;
+            animation: daxiao 2s ease-in-out infinite normal;/* ease-in-out自然缓冲 */
+        }
+        
+        .he1,.he2,.he3{
+            position: absolute; 
+            left: 100%; /*表示子菜单的左侧边缘与父菜单的右侧边缘对齐，刚好排在父菜单右边，不会重叠 */
+            top: 0; 
+            width: 250px;
+            height: 40px; 
+            margin: 0 10px;
+            border-radius: 5px;
+            display: none;/*  */
+            background-color: white; 
+            box-shadow: 5px 5px 5px rgb(197, 198, 198);
+            
+        }
+        .biao1,.biao2,.biao3{
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%; 
+            height: 100%; 
+        }
+        .biao1>li,.biao2>li,.biao3>li{
+            display: flex;
+            color: #333; 
+            justify-content: center;
+            align-items: center;
+            padding: 0 10px; 
+            font-size: 20px;
+        }
+ 
+        .biao>li:hover>.he1,.biao>li:hover>.he2,.biao>li:hover>.he3{
+            display: flex; 
+        }
+    </style>
+</head>
+<body>
+    <div class="he">
+        <ul class="biao">
+            <li>水果
+                <div class="he1">
+                    <ul class="biao1">
+                        <li class="iconfont icon-putao">葡萄</li>
+                        <li class="iconfont icon-taozi">桃子</li>
+                        <li class="iconfont icon-pingguo">苹果</li>
+                    </ul>
+                </div>
+            </li>
+            <li>蔬菜
+                <div class="he2">
+                    <ul class="biao2">
+                        <li class="iconfont icon-xiaobaicai">白菜</li>
+                        <li class="iconfont icon-luobu">萝卜</li>
+                        <li class="iconfont icon-mogu">蘑菇</li>
+                    </ul>
+                </div>
+            </li>
+            <li>饮料
+                <div class="he3">
+                    <ul class="biao3">
+                        <li class="iconfont icon-kele">可乐</li>
+                        <li class="iconfont icon-chengzhi">橙汁</li>
+                        <li class="iconfont icon-svggeshi-">雪碧</li>
+                    </ul>
+                </div>
+            </li>
+        </ul>
+    </div>
+</body>
+</html>
